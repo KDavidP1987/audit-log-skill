@@ -1,0 +1,20 @@
+{
+  "name": "audit-log-skill",
+  "owner": {
+    "name": "SkillEra IO, LLC",
+    "url": "https://skillera.io"
+  },
+  "metadata": {
+    "description": "Audit log — one plain-language record per code change (what, why, the decision, the code), kept by hooks as the work happens, with a review page, a spreadsheet and an AI-auditor packet. Works with GitHub, plain git or no version control. Published by SkillEra (skillera.io).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "audit-log",
+      "source": "./",
+      "description": "Audit log — one plain-language record per code change (what, why, the decision, the code), kept by hooks as the work happens, with a review page, a spreadsheet and an AI-auditor packet. Works with GitHub, plain git or no version control.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
