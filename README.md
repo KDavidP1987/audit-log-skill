@@ -47,7 +47,7 @@ Needs **Node 20 or newer**. `git` is optional. Nothing else is installed.
 In Claude Code:
 
 ```
-/plugin install audit-log@audit-log-skill --marketplace KDavidP1987/audit-log-skill
+/plugin install audit-log --marketplace KDavidP1987/audit-log-skill
 ```
 
 Or copy the `audit-log` folder into your assistant's skills folder:
